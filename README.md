@@ -1,8 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/clusters-dark.svg"><img src="assets/clusters-light.svg" width="100%" alt="Mohsen, written by hundreds of unlabelled points that sort themselves into six groups"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/portrait-dark.svg"><img src="assets/portrait-light.svg" width="160" alt="Portrait of Mohammed Mohsen"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I’m Mohsen. A 3D cartoon portrait between a neural network and a tensor made of dots. Data science and AI engineering, internship from February 2027"></picture>
 
 # AI systems, end to end.
 
