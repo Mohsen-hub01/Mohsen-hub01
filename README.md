@@ -101,3 +101,7 @@ Predicts how well a business would do at a location in Rabat, and explains why. 
 </table>
 
 **Built with** Python, SQL, PyTorch, scikit-learn, XGBoost, LangChain, LangGraph, MCP, OpenCV, YOLO, PostgreSQL, ChromaDB, Elasticsearch, FastAPI, Docker, MLflow, GitHub Actions, AWS and Azure.
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg"><img src="assets/graph-light.svg" width="100%" alt="My GitHub contributions rearranging themselves to spell MOHSEN"></picture>
