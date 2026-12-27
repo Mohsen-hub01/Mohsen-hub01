@@ -36,6 +36,29 @@ in France, Europe, Morocco or the UAE.
 
 <br>
 
+## Education
+
+**Data Science & AI Engineering, at two engineering schools.**
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.cesi.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cesi-dark.svg"><img src="assets/cesi-light.svg" width="100%" alt="CESI École d'Ingénieurs"></picture></a>
+
+**[CESI École d'Ingénieurs](https://www.cesi.fr)**<br>
+Bordeaux, France
+</td>
+<td width="50%" valign="top">
+<a href="https://www.inpt.ac.ma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/inpt-dark.svg"><img src="assets/inpt-light.svg" width="100%" alt="INPT, Institut National des Postes et Télécommunications"></picture></a>
+
+**[INPT](https://www.inpt.ac.ma)**<br>
+Rabat, Morocco
+</td>
+</tr>
+</table>
+
+<br>
+
 ## Projects
 
 <a href="https://github.com/Mohsen-hub01/identityshield-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/identityshield-dark.svg"><img src="assets/identityshield-light.svg" width="100%" alt="IdentityShield AI: new country +50, odd hour +20 and 3 failed attempts +30 give a risk of 100, sent to a human for review"></picture></a>
